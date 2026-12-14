@@ -14,7 +14,7 @@ Mengenali aktivitas pengguna (`LAYING`, `SITTING`, `STANDING`, `WALKING`, `WALKI
 
 Human Activity Recognition Using Smartphones (UCI Machine Learning Repository / Kaggle).
 
-- Sumber: https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
+- Sumber: https://drive.google.com/drive/folders/1_RlO1ysBklqTX3FrJEmQG9lYtbTU2JMY?usp=sharing
 - Data uji: 2.947 baris, 563 kolom
 - Dataset tidak disertakan di repo ini. Unduh `train.csv` dan `test.csv`, lalu taruh di folder `data/`.
 
