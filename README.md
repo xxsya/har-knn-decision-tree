@@ -4,7 +4,7 @@ Klasifikasi 6 aktivitas manusia dari data sensor akselerometer dan giroskop smar
 
 Tugas UTS Machine Learning, Mekatronika dan Kecerdasan Buatan, Universitas Pendidikan Indonesia.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/NAMA-REPO/blob/main/notebooks/uts_ml_har_classification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/xxsya/har-knn-decision-tree/blob/main/notebooks/har-knn-decision-tree.ipynb)
 
 ## Tujuan
 
